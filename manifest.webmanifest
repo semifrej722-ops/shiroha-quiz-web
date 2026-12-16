@@ -1,0 +1,17 @@
+{
+  "name": "Shiroha Quiz 刷题",
+  "short_name": "刷题",
+  "description": "思政、生理、解剖、英语、微生物离线刷题",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F7FB",
+  "theme_color": "#F6F7FB",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./app-icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
